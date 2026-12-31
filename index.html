@@ -83,7 +83,7 @@ dialog img{display:block;max-width:100%;height:min(65vh,740px);width:100%;object
 <body>
 <header>
 <a class="brand" href="#top" aria-label="TwinIsle Bridal, home"><span class="monogram" aria-hidden="true">T</span><span class="brand-name" aria-hidden="true"><span class="brand-twin">TwinIsle</span><span class="brand-bridal">Bridal</span></span></a>
-<nav aria-label="Main navigation"><a href="#collection">Inspiration</a><a href="#prices">Price Guide</a><a href="#visit">Contact</a></nav>
+<nav aria-label="Main navigation"><a href="#twinisle-collection">Our Collection</a><a href="#collection">Inspiration</a><a href="#prices">Price Guide</a><a href="#visit">Contact</a></nav>
 </header>
 <main id="top">
 <div class="hero">
@@ -92,10 +92,48 @@ dialog img{display:block;max-width:100%;height:min(65vh,740px);width:100%;object
 <p class="script">Inspiration</p>
 <h1>Your moment in elegance.</h1>
 <p>Discover glamorous silhouettes, luminous details and romantic bridal inspiration for your wedding day.</p>
-<div class="hero-actions"><a class="button" href="#collection">Explore the gallery</a><a class="button ghost" href="#visit">Plan a visit</a></div>
+<div class="hero-actions"><a class="button" href="#twinisle-collection">Explore our collection</a><a class="button ghost" href="#visit">Plan a visit</a></div>
 </div>
 <div class="hero-art"><img src="bridal-inspiration/glamour-1.png" alt="Bridal inspiration featuring an ivory off-shoulder ballgown" fetchpriority="high"><span class="art-label">Bridal inspiration</span></div>
 </div>
+<!-- TWINISLE-GALLERY-START -->
+<section id="twinisle-collection" style="padding:40px 20px;max-width:1200px;margin:auto">
+  <h2 style="text-align:center">The TwinIsle Collection</h2>
+  <p style="text-align:center">Explore our bridal and occasion gown collection.</p>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px">
+    <figure style="margin:0;overflow:hidden;border-radius:12px;background:#fff">
+  <img src="assets/twinisle-gallery/56188.jpg" alt="TwinIsle bridal collection 56188"
+       loading="lazy"
+       style="width:100%;height:360px;object-fit:contain;background:#f7f1ef">
+  <figcaption style="padding:12px;text-align:center">Collection 56188</figcaption>
+</figure>
+<figure style="margin:0;overflow:hidden;border-radius:12px;background:#fff">
+  <img src="assets/twinisle-gallery/56189.jpg" alt="TwinIsle bridal collection 56189"
+       loading="lazy"
+       style="width:100%;height:360px;object-fit:contain;background:#f7f1ef">
+  <figcaption style="padding:12px;text-align:center">Collection 56189</figcaption>
+</figure>
+<figure style="margin:0;overflow:hidden;border-radius:12px;background:#fff">
+  <img src="assets/twinisle-gallery/56193%20(1).jpg" alt="TwinIsle bridal collection 56193 (1)"
+       loading="lazy"
+       style="width:100%;height:360px;object-fit:contain;background:#f7f1ef">
+  <figcaption style="padding:12px;text-align:center">Collection 56193 (1)</figcaption>
+</figure>
+<figure style="margin:0;overflow:hidden;border-radius:12px;background:#fff">
+  <img src="assets/twinisle-gallery/56193.jpg" alt="TwinIsle bridal collection 56193"
+       loading="lazy"
+       style="width:100%;height:360px;object-fit:contain;background:#f7f1ef">
+  <figcaption style="padding:12px;text-align:center">Collection 56193</figcaption>
+</figure>
+<figure style="margin:0;overflow:hidden;border-radius:12px;background:#fff">
+  <img src="assets/twinisle-gallery/56194.jpg" alt="TwinIsle bridal collection 56194"
+       loading="lazy"
+       style="width:100%;height:360px;object-fit:contain;background:#f7f1ef">
+  <figcaption style="padding:12px;text-align:center">Collection 56194</figcaption>
+</figure>
+  </div>
+</section>
+<!-- TWINISLE-GALLERY-END -->
 <section id="collection">
 <div class="heading"><p class="script">A touch of glamour</p><p class="kicker">The inspiration gallery</p><h2>Find your bridal style</h2><p>Explore six looks. Select an image for a closer view.</p></div>
 <div class="gallery"><article class="look">
@@ -162,43 +200,6 @@ document.getElementById('close').onclick=()=>viewer.close();
 viewer.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();showLook(current-1)}if(e.key==='ArrowRight'){e.preventDefault();showLook(current+1)}});
 </script>
 
-<!-- TWINISLE-GALLERY-START -->
-<section id="twinisle-collection" style="padding:40px 20px;max-width:1200px;margin:auto">
-  <h2 style="text-align:center">The TwinIsle Collection</h2>
-  <p style="text-align:center">Explore our bridal and occasion gown collection.</p>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px">
-    <figure style="margin:0;overflow:hidden;border-radius:12px;background:#fff">
-  <img src="assets/twinisle-gallery/56188.jpg" alt="TwinIsle bridal collection 56188"
-       loading="lazy"
-       style="width:100%;height:360px;object-fit:contain;background:#f7f1ef">
-  <figcaption style="padding:12px;text-align:center">Collection 56188</figcaption>
-</figure>
-<figure style="margin:0;overflow:hidden;border-radius:12px;background:#fff">
-  <img src="assets/twinisle-gallery/56189.jpg" alt="TwinIsle bridal collection 56189"
-       loading="lazy"
-       style="width:100%;height:360px;object-fit:contain;background:#f7f1ef">
-  <figcaption style="padding:12px;text-align:center">Collection 56189</figcaption>
-</figure>
-<figure style="margin:0;overflow:hidden;border-radius:12px;background:#fff">
-  <img src="assets/twinisle-gallery/56193%20(1).jpg" alt="TwinIsle bridal collection 56193 (1)"
-       loading="lazy"
-       style="width:100%;height:360px;object-fit:contain;background:#f7f1ef">
-  <figcaption style="padding:12px;text-align:center">Collection 56193 (1)</figcaption>
-</figure>
-<figure style="margin:0;overflow:hidden;border-radius:12px;background:#fff">
-  <img src="assets/twinisle-gallery/56193.jpg" alt="TwinIsle bridal collection 56193"
-       loading="lazy"
-       style="width:100%;height:360px;object-fit:contain;background:#f7f1ef">
-  <figcaption style="padding:12px;text-align:center">Collection 56193</figcaption>
-</figure>
-<figure style="margin:0;overflow:hidden;border-radius:12px;background:#fff">
-  <img src="assets/twinisle-gallery/56194.jpg" alt="TwinIsle bridal collection 56194"
-       loading="lazy"
-       style="width:100%;height:360px;object-fit:contain;background:#f7f1ef">
-  <figcaption style="padding:12px;text-align:center">Collection 56194</figcaption>
-</figure>
-  </div>
-</section>
-<!-- TWINISLE-GALLERY-END -->
+
 </body>
 </html>
